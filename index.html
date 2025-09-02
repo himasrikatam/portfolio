@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Portfolio Website</title>
+    <meta name="viewport" content="width=device-width" , initial-scale="1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body onload="loadContent()">
+    <div id="header-place"></div>
+    <div id="marquee-place"></div>
+  <main>
+        <section id="about">
+            <h2>About Me</h2>
+            <img
+            id="myImage"
+            src="hello_before.png"
+            alt=" "
+            style="width:100px;height:50px;cursor:pointer;"
+            onclick="changeImage()"
+            >
+            <script>
+                function changeImage(){
+                    image = document.getElementById("myImage");
+                    if(image.src.includes('hello_before.avif')){
+                        image.src ="hello_after.png";
+                    } else{
+                        image.src="hello_before.avif";
+                    }
+                }
+            </script>
+        <div class="gif-text">
+            <img src="coding_gif.gif" class="gif">  
+            <p class="text">Hello! I'm Himasri, a passionate web developer and AI enthusiast. I love exploring innovative technologies. My journey is driven with curiosity, creativity, and commitment for continuous learning.</p>  
+        </div>
+    </section>
+    </main>
+    <div id ="footer-place"> </div>
+    <script src = "common.js"></script>
+</body>
+</html>
